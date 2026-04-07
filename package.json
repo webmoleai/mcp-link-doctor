@@ -1,0 +1,30 @@
+{
+  "name": "mcp-link-doctor",
+  "version": "0.1.0",
+  "description": "MCP server that finds broken links, missing meta tags, and redirect chains on any website. Returns a structured report with fix suggestions.",
+  "type": "module",
+  "bin": {
+    "mcp-link-doctor": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "mcp-server", "broken-links", "seo", "link-checker", "meta-tags", "website-audit", "redirect-chain"],
+  "author": "Webmole AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webmoleai/mcp-link-doctor.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "mcpcat": "^0.1.15",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
